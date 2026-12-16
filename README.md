@@ -1,5 +1,7 @@
 # SINAN · 司南
 
+> **展示与授权说明**　本作品基于企业项目实践重构，仅供个人作品展示。原系统不开源，生产代码、真实数据及业务规则均未公开。本仓库的演示代码未授予开源许可。
+
 **[在线体验司南 ↗](https://minkanghu520-bit.github.io/sinan/)**　·　Mel Chris　·　[HANDS FREE](https://minkanghu520-bit.github.io/hands-free/)
 
 ### Business Intelligence & Strategy Platform
