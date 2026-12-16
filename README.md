@@ -12,7 +12,7 @@
 
 `Data Analytics` `Automation` `Interactive Design` `Business Intelligence` `Strategy` `AI Coding`
 
-🏆 2026 企业 AI 创新竞赛 · 个人一等奖
+🏆 企业级 AI 创新竞赛 · 个人一等奖
 
 ---
 
