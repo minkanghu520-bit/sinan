@@ -6,6 +6,11 @@
 
 **[在线体验司南 / Try SINAN ↗](https://minkanghu520-bit.github.io/sinan/)**　·　Mel Chris　·　[HANDS FREE](https://minkanghu520-bit.github.io/hands-free/)
 
+[![在线体验 SINAN · Try the live demo](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E4%BD%93%E9%AA%8C-SINAN%20Live%20Demo-225fe7?style=for-the-badge)](https://minkanghu520-bit.github.io/sinan/)
+
+> 界面预览：经营看板、多维下钻、补贴试算与协作回填均可在在线演示中直接操作（合成数据）。
+> Preview: open the live demo to explore the dashboard, drill-downs, subsidy simulation and collaboration flow (synthetic data).
+
 ### Business Intelligence & Strategy Platform
 
 **一个由业务人员主导、借助 AI 构建的经营分析与策略协作平台。**  
@@ -14,7 +19,7 @@
 从最初解决个人重复性的数据分析工作，到支持多团队日常经营、策略制定与协同管理，司南在真实业务需求中持续演进。  
 I started by automating my own recurring analyses. As other teams joined, SINAN grew into a shared workspace for daily reviews, strategy and follow-up.
 
-`Data Analytics` `Automation` `Interactive Design` `Business Intelligence` `Strategy` `AI Coding`
+`Data Analytics` `Business Intelligence` `Strategy Analytics` `Automation` `Interactive Design` `AI Coding` `经营分析` `补贴策略` `数据可视化`
 
 🏆 企业级 AI 创新竞赛 · 个人一等奖  
 First prize, individual category · Internal AI innovation competition
